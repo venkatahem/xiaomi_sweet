@@ -1,0 +1,8 @@
+.repo/
+out/
+build.log
+*.zip
+*.img
+*.log
+bin/
+references/
